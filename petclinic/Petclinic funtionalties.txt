@@ -1,0 +1,30 @@
+Petclinic 
+
+Features related to Owners.
+1. View list of Pet Owners
+2. Add a new Pet Owner capturing the following details.
+a. First Name
+b. Last Name
+c. Address
+d. City
+e. Telephone
+ 
+3. Find Pet Owners by Last Name
+4. View Pet Owner details
+a. Name, Address and Mobile Number
+b. Pets owned by the Owner containing the following details about the 
+Pet
+	i. Pet Name
+	ii. Pet Date of Birth
+	iii. Pet Type (Cat, Dog, Bird, etc.)
+c. Visits made to the clinic for each Pet with following details:
+	i. Visit Date
+	ii. Description
+	iii. Actions
+5. Following operations can be performed about the Owner:
+a. Edit Owner details.
+b. Add new Pet for the Owner
+6. Following operations can be performed on an Owner’s pet:
+a. Edit Pet details.
+b. Delete Pet
+c. Add Visit
